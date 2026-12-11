@@ -1,0 +1,468 @@
+PASS Unicode count excludes whitespace
+PASS Null text
+PASS 7 calendar days
+PASS 30 calendar days
+PASS 3 months
+PASS All time
+PASS Duration
+PASS WAV length
+PASS WAV identifiers
+PASS WAV chunk lengths
+PASS PCM mono 16 kHz / 16 bit
+PASS ASR limits
+PASS Archive staged safely
+PASS Reject malformed UTF-8 instead of corrupting original text
+PASS Reject parent traversal
+PASS Reject nested traversal
+PASS Reject short recording
+PASS Reject invalid WAV header
+PASS Reject missing manifest
+PASS Reject unexpected entries
+PASS Reject inflated audio beyond cap
+PASS Reject unsafe audio names
+PASS Initial navigation offset
+PASS Independent tab offsets
+PASS Filter resets only current tab
+PASS Invalid scroll input guarded
+PASS Snapshot defensive copy
+PASS Navigation recreation restores offsets
+PASS Restoration clamps invalid values
+PASS Reduced motion and system setting respected
+PASS Long note partitioned without dropping data
+PASS Bounded chunks
+PASS Source note IDs carried
+PASS All first-part characters retained
+PASS All second-part characters retained
+PASS Surrogate pair preserved
+PASS Blank entries skipped
+PASS Reject oversized corpus instead of truncation
+PASS Cache model isolation
+PASS Cache invalidated by changed input
+PASS Prompt version isolation
+PASS 128-chunk full-tree request budget correct
+PASS Repeated analysis only regenerates final output
+PASS Revision only invalidates affected summary branch
+PASS Request cap enforced
+PASS Chinese and Latin tokenization
+PASS Related notes ranked by overlap
+PASS Unrelated notes excluded
+PASS Cross-note keyword extraction
+PASS One-off keywords excluded
+PASS memory and related: 20 checks
+PASS Chunk index 0
+PASS Valid bounded WAV segment 0
+PASS Chunk index 1
+PASS Valid bounded WAV segment 1
+PASS Chunk index 2
+PASS Valid bounded WAV segment 2
+PASS Audio slices lossless
+PASS Original audio immutable
+PASS Temporary segments removed
+PASS Failed transcription cleans temporary files
+PASS Weighted search ranks closest text
+PASS Unmatched search empty
+PASS Anniversary rediscovery
+PASS Annual filter
+PASS Archive chronological order
+PASS Markdown contains selected originals only
+PASS Topic counts compare note frequency
+PASS Bounded Unicode evidence with source ID
+PASS Silent microphone yields zero level
+PASS Loud signal bounded
+PASS Quiet real signal visible
+PASS Invalid sample count guarded
+PASS Null input guarded
+PASS Envelope rises softly
+PASS Envelope decays softly
+PASS Envelope clamped
+PASS Anchor retains offset after insertion above
+PASS Anchor retains preceding gap
+PASS Missing anchor falls back to old offset
+PASS Anchor clamp at top
+PASS Anchor overflow guarded
+PASS Sheet stays within gesture bounds
+PASS Tap jitter never dismisses sheet
+PASS Short slow drag returns to resting position
+PASS Long drag dismisses sheet
+PASS Downward fling dismisses sheet
+PASS Upward fling does not dismiss short drag
+PASS Unmeasured sheet cannot commit swipe
+PASS Keyboard and navigation insets never stack
+PASS Invalid negative insets guarded
+PASS Other tabs preserve home reading anchor
+PASS Home filter reset clears reading anchor
+PASS Invalid anchor clears relative offset
+PASS Phone reading width unchanged
+PASS Wide reading column capped
+PASS Reading width invalid sizes clamped
+PASS TTF signature accepted
+PASS OTF signature accepted
+PASS Font collections rejected
+PASS Archive rejected as font
+PASS Truncated signature rejected
+PASS Font lower bound
+PASS Font upper bound
+PASS Reading focus offset clamped
+PASS Reading focus negative bounds clamped
+PASS Valid card transition geometry
+PASS Invalid transition geometry rejected
+PASS Confirm order cancel then positive
+PASS Third action distinct above main pair
+PASS One action retains callback order
+PASS Progress dialog has no invented action
+PASS Title centered with asymmetric actions
+PASS Title centered with only back action
+PASS Constrained title never has negative width
+PASS Mixed-height controls share center axis
+PASS Constrained control offset is nonnegative
+PASS Short dialog text centered
+PASS Long and multiline explanations stay reading aligned
+PASS Compact visible button with full touch target
+PASS Icon scale and stroke in polish range
+PASS Shared surface proportions
+PASS Semantic text contrast >= 4.5:1 pair 1
+PASS Semantic text contrast >= 4.5:1 pair 2
+PASS Semantic text contrast >= 4.5:1 pair 3
+PASS Semantic text contrast >= 4.5:1 pair 4
+PASS Semantic text contrast >= 4.5:1 pair 5
+PASS Semantic text contrast >= 4.5:1 pair 6
+PASS First item consumes its own line without empty preceding line
+PASS Exact fit does not wrap
+PASS Wrap when gap and next item exceed width
+PASS Natural widths wrap on narrow layout
+PASS Same labels stay in one row when width permits
+PASS Wrap math cannot overflow
+PASS Standard phone playback fits inline
+PASS Compact width uses stacked playback
+PASS Larger measured timing text triggers stacked playback
+PASS Exact minimum seek space stays inline
+PASS One unit below threshold stacks
+PASS Remaining width allocated to seek
+PASS Insufficient width clamps to zero
+PASS Negative width clamps to zero
+PASS Invalid reserved width ignored
+PASS Exactly one gap between adjacent cards
+PASS First card does not acquire redundant gap
+PASS Negative spacing rejected
+PASS Configured and explicitly consented auto upload
+PASS Old automatic polish preference cannot authorize audio upload
+PASS Missing API key does not start upload
+PASS Active stage remains visible: queued
+PASS Process interruption is not misreported as running: queued
+PASS No duplicate retry while active: queued
+PASS Active stage remains visible: transcribing
+PASS Process interruption is not misreported as running: transcribing
+PASS No duplicate retry while active: transcribing
+PASS Active stage remains visible: polishing
+PASS Process interruption is not misreported as running: polishing
+PASS No duplicate retry while active: polishing
+PASS Failed ASR can retry
+PASS Failed polish can retry without retranscribing
+PASS Interrupted pipeline can resume manually
+PASS Unprocessed voice can start; finished transcript hides retry
+PASS Finished transcript hides status
+PASS Polish failure retains transcript status
+PASS Retry labels distinguish failed processing stage
+PASS Checkpoint waits five seconds
+PASS Checkpoint due after five seconds
+PASS Checkpoint resets after sync
+PASS PCM duration based on captured bytes
+PASS No recorded samples means zero duration
+PASS Negative capture count clamped
+PASS Navigation glyph has breathing room for fine shadow
+PASS Core voice entrance retains touch size
+PASS Visible cycle choices form symmetric two rows
+PASS Primary recorder and period button contrast
+PASS short card has no expansion affordance
+PASS truncated card shows expand
+PASS exact nine lines does not show expand
+PASS expanded long card shows collapse
+PASS shortened expanded card hides affordance
+PASS quarter-resolution dock width
+PASS dock dimension capped
+PASS zero-size sample guarded
+PASS last card scrolls above dock
+PASS focus removes dock inset
+PASS dock inset bounded by viewport
+PASS negative inset guarded
+PASS four coverage presets
+PASS ordered blur COMPOSER
+PASS ordered elevation COMPOSER
+PASS ordered tint opacity COMPOSER
+PASS ordered blur MENU
+PASS ordered elevation MENU
+PASS ordered tint opacity MENU
+PASS ordered blur CAPTURE
+PASS ordered elevation CAPTURE
+PASS ordered tint opacity CAPTURE
+PASS opaque fallback DOCK
+PASS opaque fallback COMPOSER
+PASS opaque fallback MENU
+PASS opaque fallback CAPTURE
+PASS bounded spring QUICK
+PASS exact spring endpoints QUICK
+PASS bounded spring SOFT
+PASS exact spring endpoints SOFT
+PASS bounded spring CAPTURE
+PASS exact spring endpoints CAPTURE
+PASS breath continuous periodic endpoints
+PASS reduced motion breath static
+PASS composer height to capture scale
+PASS source scale bounded with invalid geometry
+PASS source shift bounded
+PASS lens radius bounded by height
+PASS empty lens guarded
+PASS lens center inside
+PASS lens side boundary
+PASS lens upper boundary
+PASS corner outside rounded lens
+PASS bounded edge displacement
+PASS no displacement beyond edge band
+PASS symmetric displacement envelope
+PASS displacement decays away from edge
+PASS padded sampling covers displacement
+PASS AI result may attach to matching live body
+PASS late AI result rejected after edit
+PASS late AI result rejected in trash
+PASS missing expected snapshot rejected
+PASS Unicode whitespace is not meaningful note content
+PASS real text retained beside wide spaces
+PASS emoji-only notes are valid
+PASS empty WAV duration
+PASS duration recovered from actual PCM size
+PASS ten-minute WAV duration
+PASS AI excerpt never slices surrogate pair
+PASS short note stays unchanged
+PASS cancel after model response prevents cache write and next request
+PASS blank Unicode note skipped by insight pipeline
+PASS stability rules: 14 checks
+PASS Markdown: ????
+PASS Markdown: ????
+PASS Markdown: ??
+PASS Markdown: ??
+PASS Markdown: ???
+PASS Markdown: ??? C# ??
+PASS Markdown: ??????
+PASS Markdown: ??????
+PASS Markdown: ???????
+PASS Markdown: ???????
+PASS Markdown: ???
+PASS Markdown: ??????????
+PASS Markdown: ????
+PASS Markdown: ?????
+PASS Markdown: ??????
+PASS Markdown: ??????
+PASS Markdown: HTML ???
+PASS Markdown: ?? Markdown ????????
+PASS Markdown: AI ????????
+PASS Markdown: ???????????
+PASS Markdown: ????????? Markdown ??
+PASS Markdown: ????????? Markdown ??
+PASS Markdown: ??????????????
+PASS Markdown: ???
+PASS review: range covers period 0
+PASS review: totals and drill-down boundaries 0
+PASS review: range covers period 1
+PASS review: totals and drill-down boundaries 1
+PASS review: range covers period 2
+PASS review: totals and drill-down boundaries 2
+PASS review: range covers period 3
+PASS review: totals and drill-down boundaries 3
+PASS review: range covers period 4
+PASS review: totals and drill-down boundaries 4
+PASS review: range covers period 5
+PASS review: totals and drill-down boundaries 5
+PASS review: seven calendar days
+PASS review: duplicate-day and consecutive streak
+PASS review: rolling 30 days across DST
+PASS review: quarter weekly buckets
+PASS review: half-year clipped natural months
+PASS review: year clipped natural months
+PASS review: empty all-time uses months
+PASS review: long all-time uses years
+PASS review: heat scale
+PASS review: DST local day boundary
+PASS review suite
+PASS v2.8.3: structured overview
+PASS v2.8.3: invalid and missing references excluded
+PASS v2.8.3: article separated from index
+PASS v2.8.3: manual metadata
+PASS v2.8.3: manual word count metadata preserved
+PASS v2.8.3: legacy no fabricated threads
+PASS v2.8.3: automatic metadata and wrapped result
+PASS v2.8.3: layered warning retained
+PASS v2.8.3: malformed envelope preserves readable content
+PASS v2.8.3: reference dedup and overflow
+PASS v2.8.3: unicode truncation
+PASS v2.8.3: flat tone unchanged
+PASS v2.8.3: high frequency text stripe suppressed
+PASS v2.8.3: low-frequency tone and smooth transition
+PASS v2.8.3: density and sample scaling
+PASS search: Chinese offsets
+PASS search: cross-line
+PASS search: case insensitive non-overlap
+PASS search: surrogate pairs
+PASS search: empty query
+PASS search: no match
+PASS SQLite v1→v2 migration preserves notes and existing tasks
+PASS Reminder claim prevents duplicate and stale due notifications
+PASS Memory cache bounded to 600 entries
+PASS v2→v3 migration preserves original and body
+PASS default notebook seeded
+PASS legacy note has implicit default book
+PASS manual notebook assignment
+PASS notebook deletion preserves note
+PASS SQLite rejects 31st AI tag
+PASS manual tag outside AI quota
+PASS AI replacement preserves manually assigned tag
+PASS explicit tag exclusion survives reclassification
+PASS favorite does not queue reclassification
+PASS body edit marks tag classification stale
+PASS classification and edits preserve original
+PASS manual assignment protects tag structure
+PASS manual exclusion protects tag structure
+PASS failed optimization rolls back preceding renaming
+PASS whitespace-only audio note cannot block classification queue
+PASS real transcript enters pending queue
+PASS trash excluded from classification
+PASS restored note becomes eligible again
+PASS undo invalidates summaries for safe reclassification
+PASS Unicode-only whitespace cannot starve pending queue
+PASS new note notebook assignment uses existing book ID
+PASS missing notebook falls back to default without dangling relation
+PASS new note and book relationship roll back together
+PASS review SQL: scoped tag counts exclude trash and end boundary
+PASS review SQL: range, tag and favorite drill-down share scope
+PASS Business page uses shared component factories
+PASS Business page does not set typography, curvature or animation time
+PASS No inline hex colors in business page
+PASS Page spacing uses named tokens
+PASS Page sizes use named tokens
+PASS Business page delegates surface styling
+PASS Single ordinary card curvature
+PASS Single in-app dialog curvature
+PASS Reading typography uses shared tokens
+PASS Date and time pickers use shared dialog styling
+PASS Page and disclosure motion share easing
+PASS XML / Java color parity: PAPER
+PASS XML / Java color parity: ACCENT
+PASS XML / Java color parity: INK
+PASS XML / Java color parity: SECOND
+PASS XML / Java value parity: DIALOG_RADIUS
+PASS XML / Java value parity: SM
+PASS XML / Java value parity: ACTION
+PASS XML / Java value parity: DIALOG_IN
+PASS XML / Java value parity: DIALOG_OUT
+PASS XML / Java easing parity
+PASS Animation XML uses shared duration: dialog_enter
+PASS Animation XML uses shared duration: dialog_exit
+PASS Contextual menus all use one shared sheet
+PASS Sheets inherit common radius and dim
+PASS Sheet motion and gesture share central policy
+PASS Disclosure height uses shared motion
+PASS Keyboard uses unified insets handling
+PASS Restoration waits for layout and uses anchor geometry
+PASS Detail refresh keeps expanded sections
+PASS Wide reading column uses shared width token
+PASS Long reading shares typography and improves breaks
+PASS Typography shares one typeface provider
+PASS Font installation is size limited and atomic
+PASS Reading mode reversible with preserved view state
+PASS Card transition shares canonical motion
+PASS Container overlay removed when detached
+PASS App confirmation actions use one shared layout policy
+PASS Confirmation pair equal weight and shared spacing
+PASS Dialog buttons use centralized semantic backgrounds and ink
+PASS Visible button inset retains touch height
+PASS Named secondary toolbar uses symmetric center
+PASS Navigation uses bare vector glyphs with fine shadow, no selection container
+PASS Status tags use shared semantic color component
+PASS Capture and playback use shared subtle surfaces
+PASS Compact icon scale with separate navigation token
+PASS Restrained transition travel and alpha
+PASS Root content, toolbar, composer and navigation use centered bounded geometry
+PASS Toolbar and reading column share responsive width cap
+PASS Filter and state labels wrap based on actual measured widths
+PASS Natural filter sizing retains touch minimum
+PASS Card gaps occur between adjacent cards rather than at list tail
+PASS Card body remains natural full width and content-sized preview
+PASS Playback fits one row or adapts using measured time text
+PASS Editor replaces fixed height with text lines and available viewport
+PASS Calendar cells retain touch height and flexible width
+PASS Calendar rows use inset visual spacing without trailing spacer
+PASS Calendar restricted to 30-day view
+PASS Review themes and index share component styles
+PASS Review graph respects reduced motion and shared easing
+PASS Composer long press starts voice capture
+PASS Capture panel uses canonical surface and overlay
+PASS Recording waveform and orb respond to real signal
+PASS Timer tracks captured audio, not wall clock
+PASS Automatic upload requires independent opt-in
+PASS Local recording is committed before auto transcription enqueue
+PASS Queue prevents duplicate jobs and surfaces interrupted work
+PASS Home status updates existing card
+PASS Raw transcript and AI suggestion remain separately saved
+PASS Only review has a persistent period selector; insight uses shared selector in dialog
+PASS Visible choices actually change queried date range
+PASS Micro shadow only applied to opted-in glyphs without extra shape
+PASS Reading card has no tap-to-edit or tap-to-detail handler
+PASS Long text expansion appears only on actual truncation
+PASS Expanded reading stays in place and survives redraws
+PASS Existing note editing is behind shared more menu
+PASS Former detail actions retained in menu
+PASS Paper cards remain opaque; glass finish limited to operations
+PASS Dock prefilters real content continuously without sparse optical shader
+PASS Backdrop bounded and supports solid fallback
+PASS Dock reserves final card space and supports reading focus
+PASS Operation surfaces share edge and shadow parameters
+PASS Settings use grouped opaque cards
+PASS Independent composer uses own blur and tint preset
+PASS G2 G3 G4 shared by composer, menu and recording
+PASS Window blur and neutral coverage derive from preset
+PASS Shared bounded spring and cancellation
+PASS Capture transform uses actual composer geometry
+PASS Selection pulse only triggered by explicit navigation or period change
+PASS Shared micro press feedback
+PASS Capture halo uses shared breath rhythm and cached shader
+PASS AI breath limited to visible in-flight dot
+PASS App-owned dialogs use shared pop, native pickers retain original window animations
+PASS Notebook and tag pool management grouped in settings
+PASS Home card displays and filters by actual classification
+PASS Manual organization behind more menu
+PASS Auto tags require independent opt-in and check before saving
+PASS Protected assignments and explicit exclusions retained
+PASS Local upgrade and archive support classification
+PASS No decorative glass gradients or bevels
+PASS Real sampled pixel displacement on API33
+PASS Composer backdrop clipped; controls remain separate and sharp
+PASS Frost capability and fallback paths
+PASS Undo blocked during classification and requeues stale summaries
+PASS Queue retains wakeup and isolates optimization failure
+PASS Voice results check consent and trash before writing
+PASS Audio preparation is asynchronous and obsolete callbacks ignored
+PASS Save failures retain draft and notebook selection commits with note
+PASS AI polish and action suggestions reject stale body
+PASS Unchanged tag views are not rebuilt
+PASS Renderer failures retain a clean fallback surface
+PASS Only cancellable insight exposes stop control
+PASS Fixed navigation is outside animated content host
+PASS Tab transitions bounded and interruptible
+PASS Search updates list without rebuilding field and restores previous scroll
+PASS Recycle bin has direct settings entry, no redundant home menu
+PASS Input and dialog actions share horizontal inset
+PASS Composer is isolated with transparent outside mask and nonblocking gap
+PASS Native Markdown styles apply to insight and note rendering
+PASS No redundant notebook glyph on cards or management rows
+PASS Content-led insight home uses bounded archive preview and detail navigation
+PASS New manual and scheduled insights restrict citations to submitted note IDs
+PASS Scheduled notification opens the saved report
+PASS design policy: 123 checks (static checks, not visual tests)
+PASS scheduler manifest: persisted job permission for ReminderJob.java
+PASS scheduler manifest: network constraint permission for PeriodicReview.java
+PASS scheduler manifest: persisted job permission for PeriodicReview.java
+PASS scheduler manifest: protected service .PeriodicReview
+PASS scheduler manifest: protected service .ReminderJob
+PASS Java syntax: 68 Android source files (not Android type checking)
+PASS Java syntax: 1 Android source files (not Android type checking)
+PASS XML syntax: 12 files
+PASS real sample: notes=106, audio=71, multi-paragraph=33

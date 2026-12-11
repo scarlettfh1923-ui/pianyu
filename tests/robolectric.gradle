@@ -1,0 +1,22 @@
+// Opt-in JVM integration tests. Does not change app runtime dependencies.
+android.sourceSets.test.java.srcDir rootProject.file("tests/robolectric")
+android.testOptions.unitTests.includeAndroidResources = true
+dependencies {
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.robolectric:robolectric:4.14.1'
+}
+tasks.withType(Test).configureEach {
+    def legacyZip = rootProject.file("tests/fixtures/synthetic-594.zip.base64.txt")
+    inputs.file legacyZip
+    systemProperty 'pianyu.synthetic594', legacyZip.absolutePath
+    systemProperty 'robolectric.dependency.repo.url', 'https://repo.maven.apache.org/maven2'
+    testLogging { events "passed", "failed"; exceptionFormat "full" }
+}
+
+if (project.hasProperty("measureNotes")) {
+    android.sourceSets.test.java.srcDir rootProject.file("tests/bench")
+    tasks.withType(Test).configureEach {
+        testLogging.showStandardStreams = true
+        outputs.upToDateWhen { false }
+    }
+}

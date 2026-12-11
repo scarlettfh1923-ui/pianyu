@@ -1,0 +1,2 @@
+# 2.9.0 RC1
+Base: 2.8.9 RC1. Home title 28sp, note date 13sp, note horizontal padding 20dp, subtle 1dp border; shared design tokens. Search clear callback null guard. Version code 38. Flomo implementation unchanged. Existing tests/run.sh and real sample parser regression executed. No Android SDK/Gradle/device verification or rendered UI inspection; this is a limited source-level refinement, not comprehensive audit or visual acceptance. Images/attachments and orphan audio recovery remain unresolved. No private sample included.

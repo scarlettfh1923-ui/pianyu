@@ -1,0 +1,3 @@
+# 3.0.0 RC1
+Incremental source candidate from 2.9.8. Warm accent for report link, favorite state and longest streak; existing palette/layout retained. Draft flush on pause; batch status persisted before requests and interrupted status shown on reopening. Manual restart skips tagged notes. Automatic structural tag optimization disabled; explicit optimization remains. Refined classification, polishing and insight prompts. No database schema or application ID change.
+Not implemented: exact batch checkpoint/undo, imported-only filter, manual merge, full navigation restoration, settings subpages, complete UI audit. No Android SDK/Gradle build, signing, device or live API test performed. Do not treat as production release.

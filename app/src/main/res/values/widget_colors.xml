@@ -1,0 +1,11 @@
+<resources>
+    <color name="widget_card_bg">#FFFFFF</color>
+    <color name="widget_card_stroke">#E4E8F0</color>
+    <color name="widget_ink">#14171F</color>
+    <color name="widget_second">#525A6B</color>
+    <color name="widget_muted">#8B94A6</color>
+    <color name="widget_accent">#2454FF</color>
+    <color name="widget_vermilion">#FF5A36</color>
+    <color name="widget_violet">#5B32D6</color>
+    <color name="widget_refresh_bg">#EDF0F6</color>
+</resources>

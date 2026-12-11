@@ -1,0 +1,13 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.pianyu.notes'
+    compileSdk 35
+    defaultConfig { applicationId 'com.pianyu.notes'; minSdk 26; targetSdk 35; versionCode 155; versionName '5.10.1'; testInstrumentationRunner 'com.pianyu.notes.SmokeInstrumentation' }
+    buildFeatures { buildConfig true }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+
+// Only requested by the standalone integration checks.
+if (project.hasProperty("stabilityTests")) {
+    apply from: rootProject.file("tests/robolectric.gradle")
+}

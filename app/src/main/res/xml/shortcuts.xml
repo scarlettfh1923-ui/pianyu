@@ -1,0 +1,4 @@
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+  <shortcut android:shortcutId="write" android:enabled="true" android:icon="@drawable/ic_launcher" android:shortcutShortLabel="@string/quick_text"><intent android:action="com.pianyu.notes.WRITE" android:targetPackage="com.pianyu.notes" android:targetClass="com.pianyu.notes.MainActivity" /></shortcut>
+  <shortcut android:shortcutId="voice" android:enabled="true" android:icon="@drawable/ic_launcher" android:shortcutShortLabel="@string/quick_voice"><intent android:action="com.pianyu.notes.VOICE" android:targetPackage="com.pianyu.notes" android:targetClass="com.pianyu.notes.MainActivity" /></shortcut>
+</shortcuts>

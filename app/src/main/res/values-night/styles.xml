@@ -1,0 +1,25 @@
+<resources>
+<style name="AppThemeBase" parent="android:style/Theme.Material.NoActionBar">
+    <item name="android:fontFamily">sans-serif</item>
+    <item name="android:colorAccent">@color/pianyu_accent</item>
+    <item name="android:windowLightStatusBar">false</item>
+    <item name="android:statusBarColor">@color/pianyu_paper</item>
+    <item name="android:navigationBarColor">@color/pianyu_paper</item>
+    <item name="android:windowBackground">@color/pianyu_paper</item>
+    <item name="android:windowActionModeOverlay">true</item>
+</style>
+<style name="AppTheme" parent="AppThemeBase"/>
+<style name="PianyuDialog" parent="android:style/Theme.Material.Dialog.Alert">
+    <item name="android:fontFamily">sans-serif</item>
+    <item name="android:colorAccent">@color/pianyu_accent</item>
+    <item name="android:textColorPrimary">@color/pianyu_ink</item>
+    <item name="android:textColorSecondary">@color/pianyu_second</item>
+    <item name="android:windowAnimationStyle">@style/PianyuDialogMotion</item>
+</style>
+<style name="DesktopCaptureTheme" parent="android:style/Theme.Material.Dialog.NoActionBar">
+    <item name="android:windowIsFloating">true</item>
+    <item name="android:windowCloseOnTouchOutside">false</item>
+    <item name="android:colorAccent">@color/pianyu_accent</item>
+    <item name="android:windowAnimationStyle">@null</item>
+</style>
+</resources>

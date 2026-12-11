@@ -1,0 +1,29 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <application android:label="片羽" android:theme="@style/AppTheme" android:icon="@mipmap/ic_launcher" android:roundIcon="@mipmap/ic_launcher_round" android:allowBackup="false" android:usesCleartextTraffic="false" android:supportsRtl="true">
+        <service android:name=".NotionAutoSync" android:permission="android.permission.BIND_JOB_SERVICE" android:exported="true" />
+        <service android:name=".PeriodicReview" android:permission="android.permission.BIND_JOB_SERVICE" android:exported="true" />
+        <service android:name=".ReminderJob" android:permission="android.permission.BIND_JOB_SERVICE" android:exported="true" />
+        <service android:name=".RecordingService" android:exported="false" android:foregroundServiceType="microphone" />
+        <receiver android:name=".CaptureWidget" android:exported="false" android:label="极速胶囊 · 写字/录音"><intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/capture_widget"/></receiver>
+        <receiver android:name=".DesktopWidgets$QuickCard" android:exported="false" android:label="片羽速记卡"><intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/quick_card_widget"/></receiver>
+        <receiver android:name=".DesktopWidgets$Actions" android:exported="false" android:label="行动进度环"><intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/actions_widget"/></receiver>
+        <receiver android:name=".DesktopWidgets$Footprint" android:exported="false" android:label="记录足迹 · 热力图"><intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/footprint_widget"/></receiver>
+        <receiver android:name=".DesktopWidgets$Insight" android:exported="false" android:label="最新洞察"><intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/insight_widget"/></receiver>
+        <receiver android:name=".DesktopWidgets$SuperIcon" android:exported="false" android:label="片羽 · 超级图标（自由缩放）"><intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/super_icon_widget"/></receiver>
+        <receiver android:name=".DesktopWidgets$Revisit" android:exported="false" android:label="时光片羽"><intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/><action android:name="com.pianyu.notes.WIDGET_SHUFFLE_REVISIT"/></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/revisit_widget"/></receiver>
+        <activity android:name=".DesktopCapture" android:exported="false" android:excludeFromRecents="true" android:taskAffinity="com.pianyu.notes.desktop" android:theme="@style/DesktopCaptureTheme" />
+        <activity android:name=".OnboardingActivity" android:exported="false" />
+        <activity android:name=".MainActivity" android:launchMode="singleTop" android:exported="true" android:windowSoftInputMode="adjustResize">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts"/>
+            <intent-filter><action android:name="android.intent.action.SEND"/><category android:name="android.intent.category.DEFAULT"/><data android:mimeType="text/plain"/></intent-filter>
+        </activity>
+    </application>
+</manifest>

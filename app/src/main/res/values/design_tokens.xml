@@ -1,0 +1,11 @@
+<resources>
+    <color name="pianyu_paper">#F2F4F8</color>
+    <color name="pianyu_accent">#2454FF</color>
+    <color name="pianyu_ink">#14171F</color>
+    <color name="pianyu_second">#525A6B</color>
+    <dimen name="pianyu_dialog_radius">22dp</dimen>
+    <dimen name="pianyu_widget_padding">8dp</dimen>
+    <dimen name="pianyu_action_text">14sp</dimen>
+    <integer name="pianyu_dialog_in">320</integer>
+    <integer name="pianyu_dialog_out">180</integer>
+</resources>
